@@ -1,0 +1,6 @@
+transformers
+gensim
+scikit-learn
+numpy
+torch
+pandas
